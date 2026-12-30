@@ -14,3 +14,6 @@ node main.ts
 
 ## License
 MIT
+
+## Additional Notes
+Optimized for maximum engagement.
