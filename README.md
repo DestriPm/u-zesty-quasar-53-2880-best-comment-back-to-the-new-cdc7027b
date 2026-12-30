@@ -17,3 +17,6 @@ MIT
 
 ## Additional Notes
 Optimized for maximum engagement.
+
+## Update
+Further refined documentation and usage instructions.
