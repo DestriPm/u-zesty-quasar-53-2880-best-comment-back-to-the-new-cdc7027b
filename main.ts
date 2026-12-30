@@ -9,7 +9,7 @@ function generateCommentResponse(letterText: string): string {
   if (!trimmed) {
     return "Wishing everyone a wonderful and prosperous New Year filled with joy, health, and success!";
   }
-  return `Thank you for sharing this inspiring New Year letter! Reflecting on "${trimmed.slice(0, 40)}...", it truly resonates with the hope and determination we all carry into the coming year. Here's to reaching extraordinary new milestones together!`;
+  return `Thank you for sharing this inspiring New Year letter! Carefully reflecting on "${trimmed.slice(0, 40)}...", it truly resonates with the hope and determination we all carry into the coming year. Here's to reaching extraordinary new milestones together!`;
 }
 
 async function main() {
